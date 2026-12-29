@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "merchantguard"
+version = "1.0.0"
+description = "Multi-tenant customer-agent guardrails, BFCM Erlang-C queue math, and zero-dep statistical PR eval gate."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+merchantguard-gate = "merchantguard.pr_gate:main"
+
+[tool.setuptools.packages.find]
+include = ["merchantguard*"]
