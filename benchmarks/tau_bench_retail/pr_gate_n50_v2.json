@@ -1,0 +1,107 @@
+{
+  "alpha": 0.05,
+  "num_slices": 5,
+  "overall_verdict": "BLOCK_REGRESSION",
+  "slices": {
+    "exchange": {
+      "n": 12,
+      "baseline_pass_rate": 0.5833,
+      "candidate_pass_rate": 0.5833,
+      "delta": 0.0,
+      "regressions_b": 1,
+      "improvements_c": 1,
+      "mid_p_value": 1.0,
+      "bootstrap_95_ci": [
+        -0.25,
+        0.25
+      ],
+      "bca_95_ci": [
+        -0.25,
+        0.25
+      ],
+      "verdict": "HOLD_INCONCLUSIVE",
+      "bh_q_value": 1.0,
+      "bh_significant": false
+    },
+    "return": {
+      "n": 17,
+      "baseline_pass_rate": 0.6471,
+      "candidate_pass_rate": 0.5882,
+      "delta": -0.0588,
+      "regressions_b": 3,
+      "improvements_c": 2,
+      "mid_p_value": 0.6875,
+      "bootstrap_95_ci": [
+        -0.2941,
+        0.1765
+      ],
+      "bca_95_ci": [
+        -0.2941,
+        0.1765
+      ],
+      "verdict": "BLOCK_REGRESSION",
+      "bh_q_value": 1.0,
+      "bh_significant": false
+    },
+    "modify": {
+      "n": 17,
+      "baseline_pass_rate": 0.8235,
+      "candidate_pass_rate": 0.5294,
+      "delta": -0.2941,
+      "regressions_b": 5,
+      "improvements_c": 0,
+      "mid_p_value": 0.03125,
+      "bootstrap_95_ci": [
+        -0.5294,
+        -0.0588
+      ],
+      "bca_95_ci": [
+        -0.5294,
+        -0.1176
+      ],
+      "verdict": "BLOCK_REGRESSION",
+      "bh_q_value": 0.15625,
+      "bh_significant": false
+    },
+    "info_only": {
+      "n": 3,
+      "baseline_pass_rate": 1.0,
+      "candidate_pass_rate": 1.0,
+      "delta": 0.0,
+      "regressions_b": 0,
+      "improvements_c": 0,
+      "mid_p_value": 1.0,
+      "bootstrap_95_ci": [
+        0.0,
+        0.0
+      ],
+      "bca_95_ci": [
+        0.0,
+        0.0
+      ],
+      "verdict": "HOLD_INCONCLUSIVE",
+      "bh_q_value": 1.0,
+      "bh_significant": false
+    },
+    "cancel": {
+      "n": 1,
+      "baseline_pass_rate": 0.0,
+      "candidate_pass_rate": 1.0,
+      "delta": 1.0,
+      "regressions_b": 0,
+      "improvements_c": 1,
+      "mid_p_value": 0.5,
+      "bootstrap_95_ci": [
+        1.0,
+        1.0
+      ],
+      "bca_95_ci": [
+        1.0,
+        1.0
+      ],
+      "verdict": "HOLD_INCONCLUSIVE",
+      "bh_q_value": 1.0,
+      "bh_significant": false
+    }
+  }
+}

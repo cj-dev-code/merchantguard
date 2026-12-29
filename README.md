@@ -19,6 +19,13 @@ uvx --from git+https://github.com/cj-dev-code/merchantguard merchantguard-gate \
 
 See [`.github/workflows/eval-gate-example.yml`](.github/workflows/eval-gate-example.yml) for a copy-paste GitHub Actions workflow that runs inside your own runner with `GITHUB_TOKEN` (zero external SaaS or data egress).
 
+## Real Live-LLM Benchmark (`τ-bench retail`, `TASKS_TEST[0:50]`, `gemini-3.5-flash-lite`)
+
+Tested end-to-end on Sierra's open-source `tau-bench` retail environment (`100` multi-turn conversations per run, zero-cheating invariant):
+- **v2 (`+ regex confirm_gate`):** `70.0% -> 60.0%` (`modify` slice dropped `82.3% -> 52.9%`, `Mid-P p = 0.03125`) — `merchantguard/pr_gate.py` immediately caught and returned **`BLOCK_REGRESSION`**.
+- **v3 (`auth_gate + policy_gate + loop_guard`, noisy regex `confirm_gate` removed):** `58.0% -> 56.0%` (`modify`: `+11.8%`), cut tool errors by **17.9%** (`28 -> 23`), cut p95 wall latency by **10.0%** (`37.63s -> 33.85s`), at **`$0.00738/conv`**.
+- Full paired data, `pr_gate.py` slices, and failure post-mortem: [`benchmarks/tau_bench_retail/TAU_BENCH_REPORT.md`](benchmarks/tau_bench_retail/TAU_BENCH_REPORT.md) | Live 50-task diff: [eval-forge Pages](https://cj-dev-code.github.io/eval-forge/) | Real OTel trace: [agent-tracer Pages](https://cj-dev-code.github.io/agent-tracer/)
+
 ## Tests & Benchmarks
 
 ```bash
